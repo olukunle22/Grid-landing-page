@@ -1,0 +1,89 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid landing page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="flex min-h-screen flex-col bg-blue-600 text-white">
+        <!-- Nav -->
+        <header class="flex items-center justify-between border-b border-white/20 px-10 py-4 md:px-10">
+            <div class="flex items-center gap-2">
+                <div class="h-2 w-2 rounded-full bg-white"></div>
+                <h1>Bridge Collective</h1>
+            </div>
+            <button><img src="./images/icon-menu.svg" alt="Menu"></button>
+        </header>
+
+        <main class="flex flex-1 flex-col md:flex-row ">
+
+            <!-- Hero -->
+            <div class="border-b border-white/20 px-6 py-16 md:w-1/2 md:border-b-0 md:border-r md:px-10 md:py-0 md:flex md:flex-col md:justify-center">
+                <h1 class="max-w-md text-6xl font-semibold md:max-w-md md:text-6xl">A classroom for every child.</h1>
+                <p class="mt-6 max-w-sm text-white/80">
+                    We fund the schools, train the teachers, and measure what works — so every child we reach today
+                    becomes a graduate tomorrow.
+                </p>
+            </div>
+
+            <!-- Stats -->
+            <div class="grid grid-cols-2 border-l border-white/20 md:w-1/2 md:grid-cols-2">
+
+                <div class="flex flex-col justify-between border-b border-r border-white/20 p-6 min-h-44 md:border-r">
+                    <div class="flex items-center justify-between">
+                        <img src="./images/icon-sparkle.svg" alt="">
+                        <h1 class="text-3xl md:text-4xl">2.4M</h1>
+                    </div>
+                    <div>
+                        <h2 class="font-medium">Students reached</h2>
+                        <p class="text-sm text-white/70">Across 31 countries since 2011.</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col justify-between border-b border-white/20 p-6 min-h-44">
+                    <div class="flex items-center justify-between">
+                        <img src="./images/icon-plus.svg" alt="">
+                        <h1 class="text-3xl md:text-4xl">1,284</h1>
+                    </div>
+                    <div>
+                        <h2 class="font-medium">Schools partnered</h2>
+                        <p class="text-sm text-white/70">In 14 countries, from Kenya to Guatemala.</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col justify-between border-r border-white/20 p-6 min-h-44 md:border-b-0 md:border-r">
+                    <div class="flex items-center justify-between">
+                        <img src="./images/icon-arrow-right.svg" alt="">
+                        <h1 class="text-3xl md:text-4xl">38K</h1>
+                    </div>
+                    <div>
+                        <h2 class="font-medium">Teachers trained</h2>
+                        <p class="text-sm text-white/70">Equipped with modern tools and methodology.</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col justify-between p-6 min-h-44">
+                    <div class="flex items-center justify-between">
+                        <img src="./images/icon-trending-up.svg" alt="">
+                        <h1 class="text-3xl md:text-4xl">3.1×</h1>
+                    </div>
+                    <div>
+                        <h2 class="font-medium">Graduation lift</h2>
+                        <p class="text-sm text-white/70">Partner schools outperform national averages 3x.</p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <footer class="flex justify-between border-t border-white/20 px-10 py-4 text-sm md:flex-row md:justify-between md:px-10">
+            <span> © 2026 Bridge Collective</span>
+            <span>Registered charity 12345678</span>
+        </footer>
+    </div>
+</body>
+
+</html>
